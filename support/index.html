@@ -145,7 +145,6 @@ section[hidden]{display:none}
 
 <script>
 {
-// İletişim adresi belli olunca buraya yaz: örneğin "destek@ornek.com".
 const EMAIL = "";
 if (EMAIL) for (const p of document.querySelectorAll('[data-mail]')) { p.textContent = ''; const a = document.createElement('a'); a.href = 'mailto:' + EMAIL; a.textContent = EMAIL; p.append(a); }
 const show=()=>{const en=location.hash==='#en';document.getElementById('s-tr').hidden=en;document.getElementById('s-en').hidden=!en;document.documentElement.lang=en?'en':'tr';document.getElementById('sub').textContent=en?'Support':'Destek';document.title=en?'Club Ohana support':'Club Ohana destek';document.getElementById('ltr').setAttribute('aria-current',!en);document.getElementById('len').setAttribute('aria-current',en)};
